@@ -1,0 +1,9 @@
+# Installed for EDMC's system Python via pacman (not pip):
+#   python-opencv python-gobject python-dbus gst-plugin-pipewire
+# (python-mss also installed but no longer used -- see capture.py/portal_capture.py:
+#  this KDE Plasma Wayland session blocks legacy X11 screen capture, so pixel
+#  capture goes through xdg-desktop-portal ScreenCast + PipeWire instead.)
+# pip-style listing kept for reference only; PyGObject/python-dbus/GStreamer need
+# system packages with native bindings, not pip wheels, on this setup.
+opencv-python
+numpy
